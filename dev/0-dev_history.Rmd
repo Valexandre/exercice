@@ -57,7 +57,7 @@ remotes::install_local()
 # README
 usethis::use_readme_rmd()
 # Code of Conduct
-usethis::use_code_of_conduct("contact@fake.com")
+usethis::use_code_of_conduct("valexandre@leparisien.fr")
 # NEWS
 usethis::use_news_md()
 ```
@@ -77,20 +77,20 @@ usethis::use_package_doc()
 
 # GitHub
 # Add your credentials for GitHub
-usethis::create_github_token()
-gitcreds::gitcreds_set()
-
-# _Or one step at a time
-# Send your project to a new GitHub project (included in `init_share_on_github()`)
-usethis::use_github()
-
-# Set Continuous Integration
-# _GitHub (included in `init_share_on_github()`)
-usethis::use_github_action_check_standard()
-usethis::use_github_action("pkgdown")
-usethis::use_github_action("test-coverage")
-# _GitLab
-gitlabr::use_gitlab_ci(type = "check-coverage-pkgdown")
+# usethis::create_github_token()
+# gitcreds::gitcreds_set()
+# 
+# # _Or one step at a time
+# # Send your project to a new GitHub project (included in `init_share_on_github()`)
+# usethis::use_github()
+# 
+# # Set Continuous Integration
+# # _GitHub (included in `init_share_on_github()`)
+# usethis::use_github_action_check_standard()
+# usethis::use_github_action("pkgdown")
+# usethis::use_github_action("test-coverage")
+# # _GitLab
+# gitlabr::use_gitlab_ci(type = "check-coverage-pkgdown")
 ```
 
 ## Use everytime needed
@@ -111,17 +111,19 @@ fusen::add_flat_template("add")
 
 # Share the package
 
-```{r, eval=FALSE}
-# set and try pkgdown documentation website locally
-usethis::use_pkgdown()
-pkgdown::build_site()
-
+```{r}
+# set and try pkgdown documentation website
+# usethis::use_pkgdown()
+# pkgdown::build_site()
+devtools::check()
+# usethis::use_git_remote(
+#   name = "origin",
+#   url = "https://github.com/Valexandre/FuelFrontalUtility.git",
+#   overwrite = TRUE
+# )
+#puis 
+# git push -u origin main
 # build the tar.gz with vignettes to share with others
 devtools::build(vignettes = TRUE)
-
-# Share your package and its documentation on GitHub
-# usethis::create_github_token()
-# gitcreds::gitcreds_set()
-fusen::init_share_on_github()
 ```
 

@@ -17,7 +17,6 @@ knitr::opts_chunk$set(
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/Valexandre/exercice/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/Valexandre/exercice/actions/workflows/R-CMD-check.yaml)
-[![Codecov test coverage](https://codecov.io/gh/Valexandre/exercice/branch/main/graph/badge.svg)](https://app.codecov.io/gh/Valexandre/exercice?branch=main)
 <!-- badges: end -->
 
 The goal of exercice is to ...
@@ -30,10 +29,6 @@ You can install the development version of exercice from [GitHub](https://github
 # install.packages("devtools")
 devtools::install_github("Valexandre/exercice")
 ```
-
-## Documentation
-
-Full documentation website on: https://Valexandre.github.io/exercice
 
 ## Example
 
