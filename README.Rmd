@@ -27,8 +27,8 @@ The goal of exercice is to ...
 You can install the development version of exercice from [GitHub](https://github.com/) with:
 
 ``` r
-# install.packages("devtools")
-devtools::install_github("Valexandre/exercice")
+# install.packages("pak")
+pak::pak("Valexandre/exercice")
 ```
 
 ## Documentation

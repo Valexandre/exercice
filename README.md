@@ -20,8 +20,8 @@ The goal of exercice is to ...
 You can install the development version of exercice from [GitHub](https://github.com/) with:
 
 ``` r
-# install.packages("devtools")
-devtools::install_github("Valexandre/exercice")
+# install.packages("pak")
+pak::pak("Valexandre/exercice")
 ```
 
 ## Documentation
@@ -35,8 +35,6 @@ This is a basic example which shows you how to solve a common problem:
 
 ``` r
 library(exercice)
-#> Error in `library()`:
-#> ! aucun package nommé 'exercice' n'est trouvé
 ## basic example code
 ```
 
