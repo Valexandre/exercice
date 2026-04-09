@@ -1,23 +1,12 @@
 Package: exercice
-Title: Exercice Shiny Préalable À La Formation
 Version: 0.0.0.9000
-Authors@R: 
-    person("Victor", "Alexandre", , "valexandre@leparisien.fr", role = c("aut", "cre"))
-Description: Ceci est un exercice préalable à la formation Shiny de
-    Thinkr.
+Title: Exercice Shiny Préalable à La Formation
+Description: Ceci est un exercice préalable à la formation Shiny de Thinkr.
+Authors@R: person(given = "Victor",
+       family = "Alexandre",
+       role = c("aut", "cre"),
+       email = "valexandre@leparisien.fr")
 License: MIT + file LICENSE
-URL: https://github.com/Valexandre/exercice
-BugReports: https://github.com/Valexandre/exercice/issues
-Imports: 
-    glue,
-    magrittr
-Suggests: 
-    knitr,
-    rmarkdown,
-    testthat
-VignetteBuilder: 
-    knitr
-Config/fusen/version: 0.5.2
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.2.3
+RoxygenNote: 7.3.3

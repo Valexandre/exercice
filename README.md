@@ -10,7 +10,7 @@ output: github_document
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/Valexandre/exercice/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/Valexandre/exercice/actions/workflows/R-CMD-check.yaml)
-[![Codecov test coverage](https://codecov.io/gh/Valexandre/exercice/branch/main/graph/badge.svg)](https://app.codecov.io/gh/Valexandre/exercice?branch=main)
+[![Codecov test coverage](https://codecov.io/gh/Valexandre/exercice/graph/badge.svg)](https://app.codecov.io/gh/Valexandre/exercice)
 <!-- badges: end -->
 
 The goal of exercice is to ...
@@ -33,16 +33,17 @@ Full documentation website on: https://Valexandre.github.io/exercice
 This is a basic example which shows you how to solve a common problem:
 
 
-```r
+``` r
 library(exercice)
-#> Error in library(exercice): aucun package nommé 'exercice' n'est trouvé
+#> Error in `library()`:
+#> ! aucun package nommé 'exercice' n'est trouvé
 ## basic example code
 ```
 
 What is special about using `README.Rmd` instead of just `README.md`? You can include R chunks like so:
 
 
-```r
+``` r
 summary(cars)
 #>      speed           dist       
 #>  Min.   : 4.0   Min.   :  2.00  

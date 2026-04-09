@@ -8,6 +8,7 @@ editor_options:
 ```{r development, include=FALSE}
 library(testthat)
 library(glue)
+library(exercice)
 ```
 
 <!--
@@ -23,15 +24,16 @@ pkgload::load_all(export_all = FALSE)
 
 ```{r function-dire_bonjour}
 #' dire_bonjour Title
-#' @param prenom : une chaine de caractère prénom à qui dire bonjour
+#'
+#' Une fonction simple pour dire bonjour.
+#'
+#' @param prenom une chaine de caractère prénom à qui dire bonjour
 #' @importFrom glue glue
 #' @return une chaîne de caractères
 #' @export
-#'
-#' @examples
 dire_bonjour <- function(prenom="") {
   if(prenom!=""){
-    return(glue("Bonjour {prenom} !"))
+    return(glue::glue("Bonjour {prenom} !"))
   }else{
     return("Bonjour toi")
   }
@@ -52,5 +54,5 @@ test_that("dire_bonjour works", {expect_true(dire_bonjour(prenom="Victor")=="Bon
 ```{r development-inflate, eval=FALSE}
 # Run but keep eval=FALSE to avoid infinite loop
 # Execute in the console directly
-fusen::inflate(flat_file = "dev/flat_dire_bonjour.Rmd", vignette = "minimal")
+fusen::inflate(flat_file = "dev/flat_dire_bonjour.Rmd", vignette = "dire_bonjour")
 ```

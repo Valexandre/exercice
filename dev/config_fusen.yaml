@@ -3,11 +3,13 @@ flat_dire_bonjour.Rmd:
   state: active
   R: R/dire_bonjour.R
   tests: tests/testthat/test-dire_bonjour.R
-  vignettes: vignettes/minimal.Rmd
+  vignettes: vignettes/dire_bonjour.Rmd
   inflate:
     flat_file: dev/flat_dire_bonjour.Rmd
-    vignette_name: minimal
+    vignette_name: dire_bonjour
     open_vignette: true
     check: true
     document: true
     overwrite: ask
+    clean: ask
+    codecov: false

@@ -7,13 +7,13 @@
 dire_bonjour(prenom = "")
 }
 \arguments{
-\item{prenom}{: un prénom à qui dire bonjour}
+\item{prenom}{une chaine de caractère prénom à qui dire bonjour}
 }
 \value{
 une chaîne de caractères
 }
 \description{
-dire_bonjour Title
+Une fonction simple pour dire bonjour.
 }
 \examples{
 dire_bonjour(prenom="Vincent")

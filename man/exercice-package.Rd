@@ -4,17 +4,9 @@
 \name{exercice-package}
 \alias{exercice}
 \alias{exercice-package}
-\title{exercice: Exercice Shiny Préalable À La Formation}
+\title{exercice: Exercice Shiny Préalable à La Formation}
 \description{
 Ceci est un exercice préalable à la formation Shiny de Thinkr.
-}
-\seealso{
-Useful links:
-\itemize{
-  \item \url{https://github.com/Valexandre/exercice}
-  \item Report bugs at \url{https://github.com/Valexandre/exercice/issues}
-}
-
 }
 \author{
 \strong{Maintainer}: Victor Alexandre \email{valexandre@leparisien.fr}
