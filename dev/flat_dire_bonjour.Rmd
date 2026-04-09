@@ -23,7 +23,7 @@ pkgload::load_all(export_all = FALSE)
 
 ```{r function-dire_bonjour}
 #' dire_bonjour Title
-#' @param prenom : un prénom à qui dire bonjour
+#' @param prenom : une chaine de caractère prénom à qui dire bonjour
 #' @importFrom glue glue
 #' @return une chaîne de caractères
 #' @export
