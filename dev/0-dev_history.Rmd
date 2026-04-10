@@ -110,6 +110,18 @@ devtools::check()
 fusen::add_flat_template("add")
 ```
 
+# On importe des données dures
+
+```{r}
+usethis::use_directory("data-raw",ignore=TRUE )
+usethis::use_data_raw("pays")
+dir.create("inst")
+
+#mouvement du fichier puis
+pkgload::load_all()
+```
+
+
 # Share the package
 
 ```{r}
